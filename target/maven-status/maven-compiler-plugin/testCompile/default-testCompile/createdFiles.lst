@@ -1,0 +1,6 @@
+stepdefinition\Register.class
+stepdefinition\SingleList.class
+CucumberBDDFramework\TestRunner.class
+stepdefinition\Search.class
+MyHooks\Hooks.class
+stepdefinition\Login.class
